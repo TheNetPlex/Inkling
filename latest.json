@@ -1,8 +1,8 @@
 {
-  "code": 29,
-  "name": "1.28",
-  "file": "Inkling-1.28.apk",
-  "size": 4605838,
-  "sha256": "f78bd4ca925dce07424386294d9da8625ab56fadac3ae9582126afb7f2a88f48",
-  "notes": "Your card collection: open Cards, then the new Collection tab.\nImport your ManaBox CSV with its binders, foils and conditions, and export it again any time.\nOpen any card to see how many you own and where, or to add it.\nDecks work as before for now."
+  "code": 30,
+  "name": "1.29",
+  "file": "Inkling-1.29.apk",
+  "size": 4605837,
+  "sha256": "94b8b27ce0755921517e23e06cedd101ddbd5fb2b258786693e31be339e60567",
+  "notes": "More dependable updates: if Android's installer gets stuck, Inkling now says so and can download the update in your browser.\nIncludes the new Collection tab from 1.28, with ManaBox import and export."
 }
