@@ -1,8 +1,8 @@
 {
-  "code": 51,
-  "name": "1.41",
-  "file": "Inkling-1.41.apk",
-  "size": 4679872,
-  "sha256": "1922808ce0659e1f55bd4a51ee346a5517a05509cdc5d24041ae0bfb0f38861a",
-  "notes": "Voice understands more ways your phone mishears deadpoolified, and asks which card when the name doesn't come through, keeping your changes."
+  "code": 53,
+  "name": "1.42",
+  "file": "Inkling-1.42.apk",
+  "size": 4696315,
+  "sha256": "5aba247e6c95b61876e1b015dad25dd3b6432da8f3bdefa7afe632fddc3576ec",
+  "notes": "Scan card after card in Collection. Scanned cards wait in a tray to check, then go into a location or deck together. Quick controls for finish, condition, language and quantity, and an option to scan only chosen sets."
 }
