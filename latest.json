@@ -1,8 +1,8 @@
 {
-  "code": 49,
-  "name": "1.40",
-  "file": "Inkling-1.40.apk",
+  "code": 51,
+  "name": "1.41",
+  "file": "Inkling-1.41.apk",
   "size": 4679872,
-  "sha256": "5b7a23f254f197dfd8978208aee24304fecb7ac2bbdfbeb758feccde63fd3220",
-  "notes": "Voice understands sizes like 5/5 even when the phone writes 5:55, and “make a 5/5 Delighted Halfling” opens the card and makes the change. It keeps listening until you let go. The bar that named each voice edit is gone."
+  "sha256": "1922808ce0659e1f55bd4a51ee346a5517a05509cdc5d24041ae0bfb0f38861a",
+  "notes": "Voice understands more ways your phone mishears deadpoolified, and asks which card when the name doesn't come through, keeping your changes."
 }
