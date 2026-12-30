@@ -1,8 +1,8 @@
 {
-  "code": 30,
-  "name": "1.29",
-  "file": "Inkling-1.29.apk",
-  "size": 4605837,
-  "sha256": "94b8b27ce0755921517e23e06cedd101ddbd5fb2b258786693e31be339e60567",
-  "notes": "More dependable updates: if Android's installer gets stuck, Inkling now says so and can download the update in your browser.\nIncludes the new Collection tab from 1.28, with ManaBox import and export."
+  "code": 31,
+  "name": "1.30",
+  "file": "Inkling-1.30.apk",
+  "size": 4609934,
+  "sha256": "5fa7db846267378e369b95193ad9813c15241252263b0a8b9c0caf9c19ef1511",
+  "notes": "New main menu: Play, Collection and Settings.\nYour collection has its own page. Tap Add cards there to find new ones.\nTokens and e-ink writing are in Play, under Cards.\nImporting now says how many cards you own and how many are on lists."
 }
