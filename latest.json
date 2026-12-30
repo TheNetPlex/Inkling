@@ -1,8 +1,8 @@
 {
-  "code": 45,
-  "name": "1.38",
-  "file": "Inkling-1.38.apk",
-  "size": 4675776,
-  "sha256": "e0e866a17d3c3c0182178a8cdd1edbbf5f1e3d16b705be8ba38b4f866eafd7d9",
-  "notes": "Back up everything to one file, in Settings, and restore it on any copy of Inkling. It holds your collection, decks, tokens, photos, favorites, life counter and settings."
+  "code": 47,
+  "name": "1.39",
+  "file": "Inkling-1.39.apk",
+  "size": 4675775,
+  "sha256": "7715a49ff6e0a346844ee3194cfe431e117ccfbd9019fd7801cf518549f553a2",
+  "notes": "The main menu says when an update is available, and one tap starts it. It never shows during a game."
 }
