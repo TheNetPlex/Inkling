@@ -1,8 +1,8 @@
 {
-  "code": 28,
-  "name": "1.27",
-  "file": "Inkling-1.27.apk",
-  "size": 4581131,
-  "sha256": "75ccc38cbfbdc818c7bcb1690a9ec543dcf638c799b72990abd164bed24b2620",
-  "notes": "Edit cards by talking: hold the microphone on a card and say \"make it a 5/5 zombie\", \"add two counters\" or \"deadpoolify\". From the life screen, name the card too: \"make Krenko a 5/5\".\nNew Type and Gains boxes when editing.\nLots of changes on a whole card now wrap onto extra lines."
+  "code": 29,
+  "name": "1.28",
+  "file": "Inkling-1.28.apk",
+  "size": 4605838,
+  "sha256": "f78bd4ca925dce07424386294d9da8625ab56fadac3ae9582126afb7f2a88f48",
+  "notes": "Your card collection: open Cards, then the new Collection tab.\nImport your ManaBox CSV with its binders, foils and conditions, and export it again any time.\nOpen any card to see how many you own and where, or to add it.\nDecks work as before for now."
 }
