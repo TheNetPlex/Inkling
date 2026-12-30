@@ -1,8 +1,8 @@
 {
-  "code": 27,
-  "name": "1.26",
-  "file": "Inkling-1.26.apk",
-  "size": 4568787,
-  "sha256": "56769b512023ad610d851ef46afb8702ba037c4f190644b488d9d5eafd8079a2",
-  "notes": "A test update. Nothing else has changed: if you can read this in the app, updates work."
+  "code": 28,
+  "name": "1.27",
+  "file": "Inkling-1.27.apk",
+  "size": 4581131,
+  "sha256": "75ccc38cbfbdc818c7bcb1690a9ec543dcf638c799b72990abd164bed24b2620",
+  "notes": "Edit cards by talking: hold the microphone on a card and say \"make it a 5/5 zombie\", \"add two counters\" or \"deadpoolify\". From the life screen, name the card too: \"make Krenko a 5/5\".\nNew Type and Gains boxes when editing.\nLots of changes on a whole card now wrap onto extra lines."
 }
