@@ -1,8 +1,8 @@
 {
-  "code": 31,
-  "name": "1.30",
-  "file": "Inkling-1.30.apk",
-  "size": 4609934,
-  "sha256": "5fa7db846267378e369b95193ad9813c15241252263b0a8b9c0caf9c19ef1511",
-  "notes": "New main menu: Play, Collection and Settings.\nYour collection has its own page. Tap Add cards there to find new ones.\nTokens and e-ink writing are in Play, under Cards.\nImporting now says how many cards you own and how many are on lists."
+  "code": 32,
+  "name": "1.31",
+  "file": "Inkling-1.31.apk",
+  "size": 4609933,
+  "sha256": "d47ad229f6ec3ef8bea511572dc4c2fd89deff7a35f1b1b74bdb65ee117a4370",
+  "notes": "New main menu: Play, Collection and Settings.\nPlay and Collection are now fully separate. Tokens, decks and e-ink writing are in Play. Collection shows cards as printed.\nThe Undo message goes away by itself."
 }
