@@ -1,8 +1,8 @@
 {
-  "code": 26,
-  "name": "1.25",
-  "file": "Inkling-1.25.apk",
+  "code": 27,
+  "name": "1.26",
+  "file": "Inkling-1.26.apk",
   "size": 4568787,
-  "sha256": "332fdf82161cc23c341850c32dbcde63d28985ecd6745177362d0bd02cc6901a",
-  "notes": "First version that updates itself."
+  "sha256": "56769b512023ad610d851ef46afb8702ba037c4f190644b488d9d5eafd8079a2",
+  "notes": "A test update. Nothing else has changed: if you can read this in the app, updates work."
 }
