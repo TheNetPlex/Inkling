@@ -1,8 +1,8 @@
 {
-  "code": 47,
-  "name": "1.39",
-  "file": "Inkling-1.39.apk",
-  "size": 4675775,
-  "sha256": "7715a49ff6e0a346844ee3194cfe431e117ccfbd9019fd7801cf518549f553a2",
-  "notes": "The main menu says when an update is available, and one tap starts it. It never shows during a game."
+  "code": 49,
+  "name": "1.40",
+  "file": "Inkling-1.40.apk",
+  "size": 4679872,
+  "sha256": "5b7a23f254f197dfd8978208aee24304fecb7ac2bbdfbeb758feccde63fd3220",
+  "notes": "Voice understands sizes like 5/5 even when the phone writes 5:55, and “make a 5/5 Delighted Halfling” opens the card and makes the change. It keeps listening until you let go. The bar that named each voice edit is gone."
 }
