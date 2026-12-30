@@ -8,7 +8,7 @@ Inkling is an Android app for Magic: The Gathering players. It has no accounts, 
 
 Inkling keeps these in its own storage on your phone:
 
-- Your card collection, binders and decks
+- Your card collection, binders and decks, with deck notes and combo results
 - Your games, life totals and settings
 - Tokens you make, and photos you choose for them
 - Card information and pictures it has downloaded
@@ -26,7 +26,8 @@ Inkling keeps these in its own storage on your phone:
 
 Inkling contacts these services to do what you ask. Like any website, they can see your IP address and basic details about the app or phone making the request.
 
-- **Scryfall** provides card information and pictures. Inkling sends it your card searches and the names, set numbers or IDs of cards it looks up, including cards from decks and collections you import. See [Scryfall’s privacy page](https://scryfall.com/docs/privacy).
+- **Scryfall** provides card information, prices, pictures and set symbols. Inkling sends it your card searches and the names, set numbers or IDs of cards it looks up, including cards in your decks and collection. See [Scryfall’s privacy page](https://scryfall.com/docs/privacy).
+- **Commander Spellbook** receives a deck’s card names and quantities, and which card is the commander, only when you tap “Check for two-card combos” in that deck.
 - **ManaBox** receives a deck’s ID when you import a ManaBox deck link.
 - **Moxfield** opens in your browser or its own app when you choose to open a Moxfield deck.
 - **GitHub** is contacted for app updates only by copies of Inkling installed from GitHub. Copies from Google Play are updated by Google Play.
