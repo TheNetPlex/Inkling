@@ -1,8 +1,8 @@
 {
-  "code": 39,
-  "name": "1.35",
-  "file": "Inkling-1.35.apk",
-  "size": 4659268,
-  "sha256": "17c9a9b1b3d8403a5d70d394bc3d0580c1127579e596c6eaf57cfdee905ee06f",
-  "notes": "Your phone’s status bar and navigation bar stay visible. The bracket check runs by itself in a deck’s Details, with combos as bulleted lists. Test hand pictures load. One Back button inside a deck or binder."
+  "code": 41,
+  "name": "1.36",
+  "file": "Inkling-1.36.apk",
+  "size": 4667521,
+  "sha256": "a3aa68875c91923789ea24f796d6d39df3e8265ab8809facfd950f1e968f5250",
+  "notes": "Decks and your collection are linked: symbols for what’s in a deck, owned or missing, one-tap linking, sorting by owned, and search in everything, decks or the rest. New Collection page with a value ring."
 }
