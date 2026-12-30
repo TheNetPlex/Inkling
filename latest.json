@@ -1,8 +1,8 @@
 {
-  "code": 43,
-  "name": "1.37",
-  "file": "Inkling-1.37.apk",
-  "size": 4671617,
-  "sha256": "85ae3c3ad01c4ee156754906e4830e4269587c658debf0497099fd2eee8a377e",
-  "notes": "Dark mode is pure black. Collection has one bar at the bottom: Home, Search, Collection, Decks and Scan. Binders are now called Locations. A round + button adds cards, and import and export moved to the menu at the top right."
+  "code": 45,
+  "name": "1.38",
+  "file": "Inkling-1.38.apk",
+  "size": 4675776,
+  "sha256": "e0e866a17d3c3c0182178a8cdd1edbbf5f1e3d16b705be8ba38b4f866eafd7d9",
+  "notes": "Back up everything to one file, in Settings, and restore it on any copy of Inkling. It holds your collection, decks, tokens, photos, favorites, life counter and settings."
 }
