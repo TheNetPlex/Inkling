@@ -1,8 +1,8 @@
 {
-  "code": 53,
-  "name": "1.42",
-  "file": "Inkling-1.42.apk",
-  "size": 4696315,
-  "sha256": "5aba247e6c95b61876e1b015dad25dd3b6432da8f3bdefa7afe632fddc3576ec",
-  "notes": "Scan card after card in Collection. Scanned cards wait in a tray to check, then go into a location or deck together. Quick controls for finish, condition, language and quantity, and an option to scan only chosen sets."
+  "code": 55,
+  "name": "1.43",
+  "file": "Inkling-1.43.apk",
+  "size": 4819449,
+  "sha256": "6e4e558817a53ab1bca71af081498374f329371059d9a2a26b7b17cda38e9ed5",
+  "notes": "More accurate scanning: checks set code, number, artist, year, border, set symbol and promo marks. Reads the foil star. New Photo mode. Commander faces on cards in decks, and new deck symbols."
 }
