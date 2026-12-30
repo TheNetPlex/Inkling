@@ -1,8 +1,8 @@
 {
-  "code": 33,
-  "name": "1.32",
-  "file": "Inkling-1.32.apk",
-  "size": 4626378,
-  "sha256": "b45b7a6add66c4c973f7e3c18f3482f840c144d73fd64e17cb30851c8e6fc740",
-  "notes": "Decks: your ManaBox decks are now Inkling's decks, in Collection, with a picture and a commander for each. Commander check, mana curve, cards to buy, and lists in and out as text. Play uses the same decks for tokens. Decks saved in older versions are removed, once.\nNew logo and main menu."
+  "code": 35,
+  "name": "1.33",
+  "file": "Inkling-1.33.apk",
+  "size": 4642763,
+  "sha256": "49e3b2a030bba90edc0046e383dca8b16a7fca8dd35f171d6fa0a7b0c81ffe41",
+  "notes": "Decklists are now rows with art, set symbol, mana cost and price, grouped by type. Each deck has a Stats tab with graphs and a Details tab with a bracket calculator, total value, notes and a test hand. Dark mode for the whole app: choose it in Settings, or let it follow your phone."
 }
