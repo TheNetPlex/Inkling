@@ -1,8 +1,8 @@
 {
-  "code": 32,
-  "name": "1.31",
-  "file": "Inkling-1.31.apk",
-  "size": 4609933,
-  "sha256": "d47ad229f6ec3ef8bea511572dc4c2fd89deff7a35f1b1b74bdb65ee117a4370",
-  "notes": "New main menu: Play, Collection and Settings.\nPlay and Collection are now fully separate. Tokens, decks and e-ink writing are in Play. Collection shows cards as printed.\nThe Undo message goes away by itself."
+  "code": 33,
+  "name": "1.32",
+  "file": "Inkling-1.32.apk",
+  "size": 4626378,
+  "sha256": "b45b7a6add66c4c973f7e3c18f3482f840c144d73fd64e17cb30851c8e6fc740",
+  "notes": "Decks: your ManaBox decks are now Inkling's decks, in Collection, with a picture and a commander for each. Commander check, mana curve, cards to buy, and lists in and out as text. Play uses the same decks for tokens. Decks saved in older versions are removed, once.\nNew logo and main menu."
 }
