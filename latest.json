@@ -1,8 +1,8 @@
 {
-  "code": 37,
-  "name": "1.34",
-  "file": "Inkling-1.34.apk",
-  "size": 4655173,
-  "sha256": "a9cf0e131b365f6d0fdfaf4c6e8bca6dde7525a234125fc54e700d54b5d98019",
-  "notes": "A new page for each card in Collection: swipe between cards, see the price and how it has changed since you bought it.\nFilters, two-step sorting and grouping for your cards, and a way to select several at once.\nPatch notes in Settings."
+  "code": 39,
+  "name": "1.35",
+  "file": "Inkling-1.35.apk",
+  "size": 4659268,
+  "sha256": "17c9a9b1b3d8403a5d70d394bc3d0580c1127579e596c6eaf57cfdee905ee06f",
+  "notes": "Your phone’s status bar and navigation bar stay visible. The bracket check runs by itself in a deck’s Details, with combos as bulleted lists. Test hand pictures load. One Back button inside a deck or binder."
 }
