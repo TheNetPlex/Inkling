@@ -1,8 +1,8 @@
 {
-  "code": 35,
-  "name": "1.33",
-  "file": "Inkling-1.33.apk",
-  "size": 4642763,
-  "sha256": "49e3b2a030bba90edc0046e383dca8b16a7fca8dd35f171d6fa0a7b0c81ffe41",
-  "notes": "Decklists are now rows with art, set symbol, mana cost and price, grouped by type. Each deck has a Stats tab with graphs and a Details tab with a bracket calculator, total value, notes and a test hand. Dark mode for the whole app: choose it in Settings, or let it follow your phone."
+  "code": 37,
+  "name": "1.34",
+  "file": "Inkling-1.34.apk",
+  "size": 4655173,
+  "sha256": "a9cf0e131b365f6d0fdfaf4c6e8bca6dde7525a234125fc54e700d54b5d98019",
+  "notes": "A new page for each card in Collection: swipe between cards, see the price and how it has changed since you bought it.\nFilters, two-step sorting and grouping for your cards, and a way to select several at once.\nPatch notes in Settings."
 }
