@@ -1,8 +1,8 @@
 {
-  "code": 65,
-  "name": "1.48",
-  "file": "Inkling-1.48.apk",
-  "size": 4844147,
-  "sha256": "a225add3ad9e29268f736147ebcc2a20c0a4af8f5b2758c24d377787faedb8ec",
-  "notes": "Trades: put in both sides, add cash, and see who comes out ahead. Finishing a trade moves the cards in your collection. Sets: how complete each set is, what's missing and about what it costs, and a one-tap list of what's missing."
+  "code": 67,
+  "name": "1.49",
+  "file": "Inkling-1.49.apk",
+  "size": 4885170,
+  "sha256": "6bb08f259e28f439acab6f4ea0204a1b267945d67c0ec58cf76a9aedc2954fb9",
+  "notes": "Prices, in Collection: what your collection was worth over 90 days, and which cards are rising and falling. Each card has a price chart from TCGplayer, Card Kingdom, Cardmarket and Mana Pool. It's a download you turn on once. Inkling now says when a version is out even if Google Play is slow to notice. Playmats are soft pastels in dark mode."
 }
