@@ -1,8 +1,8 @@
 {
-  "code": 69,
-  "name": "1.50",
-  "file": "Inkling-1.50.apk",
-  "size": 4893421,
-  "sha256": "636bc6b34575562e39b67f98a6cb37f8e44957c9f1f4a78a08c9616c692d66b9",
-  "notes": "Play a deck out alone, from its Details tab: mulligans, turns, tapping, counters, tokens, your graveyard and every other pile, with Undo for everything. Drag cards to move them, tap to tap, and hold a card for more. The game is kept if you leave."
+  "code": 71,
+  "name": "1.51",
+  "file": "Inkling-1.51.apk",
+  "size": 4897577,
+  "sha256": "953da3cd84ecf111084d1287bcf9a1d72756b690545efad4ddc1111f155b253a",
+  "notes": "Sold cards, in Collection: sell one card or several, with fees, and see what you made. A sale can be taken back.\nChoose whose prices Inkling uses, in Settings: TCGplayer, Card Kingdom or Mana Pool.\nA card's page compares each store's price today, and what it buys the card for."
 }
