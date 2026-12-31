@@ -1,8 +1,8 @@
 {
-  "code": 57,
-  "name": "1.44",
-  "file": "Inkling-1.44.apk",
-  "size": 4819450,
-  "sha256": "e29416371c6f76e2982ff3c8ead5bb93a918431336634a7a6062f1e48f2b7942",
-  "notes": "A cleaner Scan screen: the camera fills it, with a strip for the tray, light and settings, and quick controls at the bottom. The tray opens over the camera, with search. The play symbol while the camera starts is gone."
+  "code": 59,
+  "name": "1.45",
+  "file": "Inkling-1.45.apk",
+  "size": 4823545,
+  "sha256": "97a0627f64de64395aedb45efaa03b57f6079a4b133ed2e285f30f02ff82f67e",
+  "notes": "Decks for 18 formats, from a dropdown that starts with Commander. Details checks each deck by its format's rules: legal, banned and restricted cards, deck size, copies and sideboard."
 }
