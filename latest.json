@@ -1,8 +1,8 @@
 {
-  "code": 63,
-  "name": "1.47",
-  "file": "Inkling-1.47.apk",
-  "size": 4827644,
-  "sha256": "c163277ee124c886395cf1f0ec99ad0fc2cdc2e060775092ff9866e9ee477ec2",
-  "notes": "Bracket checks count combos again. Card-shaped scan outline. Move and zoom a deck's portrait. Sort and filter your decks. Richer playmats in dark mode. Day and night is one switch. The game timer waits for your tap. Locations is now Storage, and the main menu is Home."
+  "code": 65,
+  "name": "1.48",
+  "file": "Inkling-1.48.apk",
+  "size": 4844147,
+  "sha256": "a225add3ad9e29268f736147ebcc2a20c0a4af8f5b2758c24d377787faedb8ec",
+  "notes": "Trades: put in both sides, add cash, and see who comes out ahead. Finishing a trade moves the cards in your collection. Sets: how complete each set is, what's missing and about what it costs, and a one-tap list of what's missing."
 }
