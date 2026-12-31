@@ -1,8 +1,8 @@
 {
-  "code": 71,
-  "name": "1.51",
-  "file": "Inkling-1.51.apk",
-  "size": 4897577,
-  "sha256": "953da3cd84ecf111084d1287bcf9a1d72756b690545efad4ddc1111f155b253a",
-  "notes": "Sold cards, in Collection: sell one card or several, with fees, and see what you made. A sale can be taken back.\nChoose whose prices Inkling uses, in Settings: TCGplayer, Card Kingdom or Mana Pool.\nA card's page compares each store's price today, and what it buys the card for."
+  "code": 73,
+  "name": "1.52",
+  "file": "Inkling-1.52.apk",
+  "size": 6314857,
+  "sha256": "d88a5f02588256c1aff586c3f8b7081d248499b360ec12d6f310bf40011584bf",
+  "notes": "Scan reads cards in German, French, Italian, Spanish and Portuguese, and shows their English name.\nNewer cards in Japanese, Korean, Russian and Chinese are found by the set and number in their small print.\nThe language is filled in for you. Tap a scanned card to read what it says in English."
 }
