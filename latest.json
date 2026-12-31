@@ -1,8 +1,8 @@
 {
-  "code": 61,
-  "name": "1.46",
-  "file": "Inkling-1.46.apk",
-  "size": 4823545,
-  "sha256": "d70dfb4190a19130334deb7db4a714b1ac85198cece024d6f69b020896934682",
-  "notes": "Every format's deck rules checked again, and four more formats: Duel Commander, Competitive Brawl, Tiny Leaders and Alchemy. Fixes for Pauper Commander leaders and Oathbreaker partners."
+  "code": 63,
+  "name": "1.47",
+  "file": "Inkling-1.47.apk",
+  "size": 4827644,
+  "sha256": "c163277ee124c886395cf1f0ec99ad0fc2cdc2e060775092ff9866e9ee477ec2",
+  "notes": "Bracket checks count combos again. Card-shaped scan outline. Move and zoom a deck's portrait. Sort and filter your decks. Richer playmats in dark mode. Day and night is one switch. The game timer waits for your tap. Locations is now Storage, and the main menu is Home."
 }
