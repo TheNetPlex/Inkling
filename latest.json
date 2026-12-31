@@ -1,8 +1,8 @@
 {
-  "code": 67,
-  "name": "1.49",
-  "file": "Inkling-1.49.apk",
-  "size": 4885170,
-  "sha256": "6bb08f259e28f439acab6f4ea0204a1b267945d67c0ec58cf76a9aedc2954fb9",
-  "notes": "Prices, in Collection: what your collection was worth over 90 days, and which cards are rising and falling. Each card has a price chart from TCGplayer, Card Kingdom, Cardmarket and Mana Pool. It's a download you turn on once. Inkling now says when a version is out even if Google Play is slow to notice. Playmats are soft pastels in dark mode."
+  "code": 69,
+  "name": "1.50",
+  "file": "Inkling-1.50.apk",
+  "size": 4893421,
+  "sha256": "636bc6b34575562e39b67f98a6cb37f8e44957c9f1f4a78a08c9616c692d66b9",
+  "notes": "Play a deck out alone, from its Details tab: mulligans, turns, tapping, counters, tokens, your graveyard and every other pile, with Undo for everything. Drag cards to move them, tap to tap, and hold a card for more. The game is kept if you leave."
 }
