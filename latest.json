@@ -1,8 +1,8 @@
 {
-  "code": 59,
-  "name": "1.45",
-  "file": "Inkling-1.45.apk",
+  "code": 61,
+  "name": "1.46",
+  "file": "Inkling-1.46.apk",
   "size": 4823545,
-  "sha256": "97a0627f64de64395aedb45efaa03b57f6079a4b133ed2e285f30f02ff82f67e",
-  "notes": "Decks for 18 formats, from a dropdown that starts with Commander. Details checks each deck by its format's rules: legal, banned and restricted cards, deck size, copies and sideboard."
+  "sha256": "d70dfb4190a19130334deb7db4a714b1ac85198cece024d6f69b020896934682",
+  "notes": "Every format's deck rules checked again, and four more formats: Duel Commander, Competitive Brawl, Tiny Leaders and Alchemy. Fixes for Pauper Commander leaders and Oathbreaker partners."
 }
