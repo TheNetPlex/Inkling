@@ -1,8 +1,8 @@
 {
-  "code": 75,
-  "name": "1.53",
-  "file": "Inkling-1.53.apk",
+  "code": 77,
+  "name": "1.54",
+  "file": "Inkling-1.54.apk",
   "size": 6323109,
-  "sha256": "6dfff171b950e5911e02fd3f82e42ebc756718d7085fea7cec16061972bbb0a1",
-  "notes": "Articles, in Collection: the newest headlines from the Magic sites you choose. Tap one to read it on its own site.\nMTGGoldfish and Card Kingdom are listed to start with, and you can add other sites by their address."
+  "sha256": "acf09dd3be0792695ce594164ab0621a1a5ddeef3a360ad941f8fd0c3cfd40f9",
+  "notes": "Prices download by themselves when you open Inkling. The first download, about 170 MB, waits for Wi-Fi.\nAfter that, each new day is about 6 MB and comes over Wi-Fi or mobile data."
 }
