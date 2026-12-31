@@ -1,8 +1,8 @@
 {
-  "code": 55,
-  "name": "1.43",
-  "file": "Inkling-1.43.apk",
-  "size": 4819449,
-  "sha256": "6e4e558817a53ab1bca71af081498374f329371059d9a2a26b7b17cda38e9ed5",
-  "notes": "More accurate scanning: checks set code, number, artist, year, border, set symbol and promo marks. Reads the foil star. New Photo mode. Commander faces on cards in decks, and new deck symbols."
+  "code": 57,
+  "name": "1.44",
+  "file": "Inkling-1.44.apk",
+  "size": 4819450,
+  "sha256": "e29416371c6f76e2982ff3c8ead5bb93a918431336634a7a6062f1e48f2b7942",
+  "notes": "A cleaner Scan screen: the camera fills it, with a strip for the tray, light and settings, and quick controls at the bottom. The tray opens over the camera, with search. The play symbol while the camera starts is gone."
 }
