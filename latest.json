@@ -1,8 +1,8 @@
 {
-  "code": 79,
-  "name": "1.55",
-  "file": "Inkling-1.55.apk",
-  "size": 6323109,
-  "sha256": "4cc72d80ac18d8c1b5abeb8bd9713f450b1117613c00b6e3572637ab5578e48f",
-  "notes": "Tap a deck's name or portrait on a card's page to open that deck. The Decks page buttons line up with the decks below."
+  "code": 81,
+  "name": "1.56",
+  "file": "Inkling-1.56.apk",
+  "size": 6335396,
+  "sha256": "e4cd428958b97c7147e465bb17bc2222e1be5ecd36fd2a1e485b4019fa6c5640",
+  "notes": "Scanning fixes from your real cards: reads the small print and foil star on shiny cards, compares every printing, asks before counting the same card twice, and says Hold still for as long as it needs. Flash and Automatic/Photo buttons next to the tray. Tap a scanned card's picture to see it full screen."
 }
