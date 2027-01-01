@@ -1,8 +1,8 @@
 {
-  "code": 81,
-  "name": "1.56",
-  "file": "Inkling-1.56.apk",
-  "size": 6335396,
-  "sha256": "e4cd428958b97c7147e465bb17bc2222e1be5ecd36fd2a1e485b4019fa6c5640",
-  "notes": "Scanning fixes from your real cards: reads the small print and foil star on shiny cards, compares every printing, asks before counting the same card twice, and says Hold still for as long as it needs. Flash and Automatic/Photo buttons next to the tray. Tap a scanned card's picture to see it full screen."
+  "code": 83,
+  "name": "1.57",
+  "file": "Inkling-1.57.apk",
+  "size": 6335397,
+  "sha256": "b685ac543be9b58cd223ae569556bfa3eec0ff866d2c0ad36df88b52ab67bd95",
+  "notes": "Scan always opens in Automatic. Photo stays on until you leave the scanner, and the switch next to the flash turns it on again."
 }
