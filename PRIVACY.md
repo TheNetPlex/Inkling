@@ -1,6 +1,6 @@
 # Inkling privacy policy
 
-Last updated: December 30, 2026
+Last updated: December 31, 2026
 
 Inkling is an Android app for Magic: The Gathering players. It has no accounts, no ads and no analytics. The developer doesn’t run a server for it and never receives your collection, decks, games, photos or voice.
 
@@ -30,7 +30,9 @@ Inkling contacts these services to do what you ask. Like any website, they can s
 - **Commander Spellbook** receives a Commander deck’s card names and quantities, and which card is the commander, to look for combos. From version 1.35, this happens when you open the deck’s Details tab, if the deck has changed or the last check failed. In earlier versions, it happens only when you tap “Check for two-card combos”.
 - **ManaBox** receives a deck’s ID when you import a ManaBox deck link.
 - **Moxfield** opens in your browser or its own app when you choose to open a Moxfield deck.
-- **GitHub** is contacted for app updates only by copies of Inkling installed from GitHub. Copies from Google Play are updated by Google Play.
+- **MTGJSON** provides price history. Inkling downloads it by itself when you open the app, and adds new prices each day, unless you delete the price history. It downloads the same price files for everyone and sends nothing about your cards.
+- **Article sites** you choose are contacted for their newest headlines when you open Articles. Tapping a headline opens it in your browser.
+- **GitHub** is contacted for app updates by copies of Inkling installed from GitHub. Copies from Google Play are updated by Google Play, and only read the newest version’s number from GitHub.
 
 Inkling connects to these services over encrypted HTTPS. It doesn’t sell your information or share it for advertising.
 
