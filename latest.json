@@ -1,8 +1,8 @@
 {
-  "code": 77,
-  "name": "1.54",
-  "file": "Inkling-1.54.apk",
+  "code": 79,
+  "name": "1.55",
+  "file": "Inkling-1.55.apk",
   "size": 6323109,
-  "sha256": "acf09dd3be0792695ce594164ab0621a1a5ddeef3a360ad941f8fd0c3cfd40f9",
-  "notes": "Prices download by themselves when you open Inkling. The first download, about 170 MB, waits for Wi-Fi.\nAfter that, each new day is about 6 MB and comes over Wi-Fi or mobile data."
+  "sha256": "4cc72d80ac18d8c1b5abeb8bd9713f450b1117613c00b6e3572637ab5578e48f",
+  "notes": "Tap a deck's name or portrait on a card's page to open that deck. The Decks page buttons line up with the decks below."
 }
