@@ -1,8 +1,8 @@
 {
-  "code": 83,
-  "name": "1.57",
-  "file": "Inkling-1.57.apk",
+  "code": 85,
+  "name": "1.58",
+  "file": "Inkling-1.58.apk",
   "size": 6335397,
-  "sha256": "b685ac543be9b58cd223ae569556bfa3eec0ff866d2c0ad36df88b52ab67bd95",
-  "notes": "Scan always opens in Automatic. Photo stays on until you leave the scanner, and the switch next to the flash turns it on again."
+  "sha256": "470f78cdac20b4d979d31712b574f0350bc54f013133fb9407507777fe6f063c",
+  "notes": "Going back from a deck keeps your place in the list. The scanner's camera starts faster, and the card outline no longer runs under the buttons at the top right."
 }
